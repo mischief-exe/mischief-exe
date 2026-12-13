@@ -29,7 +29,7 @@ green (among us show)<br/>
 kris (deltarune)<br/>
 expendable (pressure) - heavykin<br/>
 mr. puzzles (smg4/cav)<br/>
-malbear (bear alpha)
+malbear (bear alpha)<br/>
 <br/>
 i'd prefer if yumes of these characters do not int<br/>
 except mr. puzzles and i can make exceptions but they<br/>
