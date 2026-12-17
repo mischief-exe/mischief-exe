@@ -26,7 +26,7 @@ skeet (itzskeet_playz)<br/>
 leafy (bfdi)<br/>
 green (among us show)<br/>
 kris (deltarune)<br/>
-expendable (pressure) - heavykin<br/>
+expendable (pressure)<br/>
 mr. puzzles (smg4/cav)<br/>
 malbear (bear alpha)<br/>
 <br/>
