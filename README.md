@@ -10,11 +10,10 @@ pfp by meowcrowave on twitter<br/>
 <br/>
 <details>
 <summary>yumelist</summary>
-ginger (dandy's world) - candysharing (sharing, but can get jealous of doubles)<br/>
+ginger (dandy's world) - mirrorsharing<br/>
 mr. puzzles (smg4/cav) - mirrorsharing<br/>
 alma (doors) - mirrorsharing<br/>
 dessa (dandy's world) - mirrorsharing<br/>
-do not ask me why ginger is different<br/>
 <br/>
 other yume types<br/>
 deep sea bunny (pressure) - yumepet<br/>
