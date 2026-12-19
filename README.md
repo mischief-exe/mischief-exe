@@ -16,7 +16,6 @@ alma (doors) - mirrorsharing<br/>
 dessa (dandy's world) - mirrorsharing<br/>
 <br/>
 other yume types<br/>
-deep sea bunny (pressure) - yumepet<br/>
 squid ink cookie (cookie run) - yumechild
 </details><br/>
 <br/>
@@ -26,7 +25,6 @@ skeet (itzskeet_playz)<br/>
 leafy (bfdi)<br/>
 green (among us show)<br/>
 kris (deltarune)<br/>
-expendable (pressure)<br/>
 mr. puzzles (smg4/cav)<br/>
 malbear (bear alpha)<br/>
 <br/>
