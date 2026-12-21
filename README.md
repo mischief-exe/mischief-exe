@@ -1,6 +1,6 @@
 <img width="150" height="20" alt="blinkiesCafe-8W" src="https://github.com/user-attachments/assets/9f3812fd-64e5-4714-ba37-d7a101b303dc" /><br/>
 <img width="680" height="240" alt="ab30b6fccb241b6787ce6b3b3ea20559" src="https://github.com/user-attachments/assets/98310e22-1843-4179-b67b-e925fb723921" /><br/>
-hihi! i'm scorpendable, but just call me scor cause scorpendables my full legal name<br/>
+hihi! i'm scor. the REAL scor!<br/>
 <br/>
 im a minor and i associate myself with alot of fictional characters<br/>
 <br/>
