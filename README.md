@@ -34,6 +34,6 @@ are VERY VERY rare
 </details><br/>
 <br/>
 <details>
-<summary>my prison charge</summary>
-<img width="582" height="70" alt="Screenshot 2026-11-22 124925" src="https://github.com/user-attachments/assets/94b61da4-f9c6-4c4a-8c20-6170aca7fea2" /> in herebyguilty-pt's prison
+<summary>favourite pokemon</summary>
+ok so i know this isn't really needed BUT i just need to type about how much i actually love scorbunny to the point where it's been my online name for like, what, 5 years?? scorbunny will always have a special place in my heart and there's no denying that, i really REALLY want more scorbunny merch and scorbunny things in general, maybe even a cosplay at some point? idk. i just REALLY REALLY REALLY like scorbunny
 </details>
